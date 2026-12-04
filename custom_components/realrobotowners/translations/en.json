@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "RealRobotOwners",
+        "description": "Asks you once, for each robot vacuum, mower or self-cleaning litter box in Home Assistant, whether you'd like to leave a review for other owners. It waits until you've had the robot for 6 months (you can change this in the options). It never sends anything anywhere: you get a notification with a link, and that's all."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "RealRobotOwners is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "RealRobotOwners options",
+        "data": {
+          "ask_after_months": "Ask after this many months of owning a robot",
+          "skip_devices": "Never ask about these robots"
+        }
+      }
+    }
+  }
+}
