@@ -1,7 +1,9 @@
 {
   "domain": "realrobotowners",
   "name": "RealRobotOwners",
-  "codeowners": ["@Beseder00"],
+  "codeowners": [
+    "@Beseder00"
+  ],
   "config_flow": true,
   "documentation": "https://github.com/RealRobotOwners/home-assistant-realrobotowners",
   "integration_type": "service",
@@ -9,5 +11,5 @@
   "issue_tracker": "https://github.com/RealRobotOwners/home-assistant-realrobotowners/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
